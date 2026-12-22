@@ -80,5 +80,8 @@
     "aparavi-dtc-universal.esm.mjs",
     "aparavi-dtc-universal.d.ts",
     "README.md"
-  ]
+  ],
+  "dependencies": {
+    "chunk-reload": "^0.1.1"
+  }
 }
